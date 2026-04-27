@@ -47,16 +47,17 @@ Built and maintained by [ORBIRESEARCH](https://orbiresearch.com).
 ### Layer 4 — Hermes (Implementation)
 
 Files derived from Layers 1-3:
-
+```
 agent/
-├── SOUL.md          # Identity, tone, boundaries
-├── AGENTS.md        # Project context, roles, handoff
-├── USER.md          # User preferences, output style
-├── MEMORY.md        # Memory rules
-├── skills/          # Procedural skill modules
-├── prompts/         # Task-layer prompt files
-├── .env             # API keys, secrets
-└── config.yaml      # Model, provider, runtime
+├── SOUL.md           # Identity, tone, boundaries
+├── AGENTS.md         # Project context, roles, handoff
+├── USER.md           # User preferences, output style
+├── MEMORY.md         # Memory rules
+├── skills/           # Procedural skill modules
+├── prompts/          # Task-layer prompt files
+├── .env              # API keys, secrets
+└── config.yaml       # Model, provider, runtime
+```
 
 ## Agent Discovery Brief
 
